@@ -1,0 +1,7 @@
+[
+  { "name": "HTML5", "level": "Core" },
+  { "name": "CSS3", "level": "Core" },
+  { "name": "JavaScript (ES6+)", "level": "Core" },
+  { "name": "React", "level": "Core" },
+  { "name": "Python", "level": "Other" }
+]
